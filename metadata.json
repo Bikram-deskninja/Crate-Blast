@@ -1,0 +1,6 @@
+{
+  "name": "Crate Blast",
+  "description": "Tactical 2D sorting and conveyor puzzle game with ammo flow, boosters, and Vault upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
